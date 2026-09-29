@@ -1,0 +1,12 @@
+IMAGENS PERSONALIZADAS DO PORTFÓLIO
+
+Adicione depois, nesta mesma pasta:
+
+1) erick-zaratini.webp
+   Foto de perfil do Erick.
+   É usada no cabeçalho e no Hero.
+
+2) footer-background.jpg
+   Foto/imagem de fundo do rodapé.
+
+O site possui fallback e continua funcionando sem essas duas imagens.

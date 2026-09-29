@@ -1,0 +1,95 @@
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.85rem 1.5rem; font-family: var(--font-mono); font-size: var(--fs-sm);
+  font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase;
+  border-radius: var(--radius-md); transition: all var(--t-base);
+  cursor: pointer; white-space: nowrap; border: 2px solid transparent;
+}
+.btn--primary { background: var(--green); color: var(--bg); border-color: var(--green); }
+.btn--primary:hover { box-shadow: var(--glow-green); transform: translateY(-2px); }
+.btn--secondary { background: transparent; color: var(--cyan); border-color: var(--cyan); }
+.btn--secondary:hover { background: rgba(0, 217, 255, 0.1); box-shadow: var(--glow-cyan); transform: translateY(-2px); }
+
+.badge {
+  display: inline-flex; align-items: center; padding: 0.3rem 0.7rem;
+  font-family: var(--font-mono); font-size: var(--fs-xs); font-weight: 500;
+  border-radius: var(--radius-pill); border: 1px solid currentColor;
+  background: rgba(255, 255, 255, 0.02); white-space: nowrap;
+}
+.badge--html    { color: var(--orange); }
+.badge--css     { color: var(--cyan); }
+.badge--js      { color: var(--gold); }
+.badge--python  { color: var(--purple); }
+.badge--git     { color: var(--green); }
+.badge--ai      { color: #FF6BD5; }
+.badge--netlify { color: var(--cyan); }
+
+.hud {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.4rem 0.9rem; background: rgba(57, 255, 20, 0.08);
+  border: 1px solid rgba(57, 255, 20, 0.3); border-radius: var(--radius-pill);
+  font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--green);
+  letter-spacing: 0.08em;
+}
+.hud__pulse {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--green);
+  box-shadow: 0 0 8px var(--green); animation: pulse 1.8s infinite; flex-shrink: 0;
+}
+.hud__divider { width: 1px; height: 12px; background: rgba(57, 255, 20, 0.3); }
+.hud__text { color: var(--white); }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.5; transform: scale(0.85); }
+}
+
+/* ═══ ÍCONES DE CONTATO — BRAND / NEON ═══ */
+.contact__icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  font-size: 1.55rem;
+  margin-bottom: .35rem;
+}
+.contact__icon i {
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 0 9px currentColor);
+}
+.contact__icon--instagram { color: #ff4fd8; }
+.contact__icon--linkedin { color: #29a9ff; }
+.contact__icon--github { color: #f5f7ff; }
+.contact__icon--whatsapp { color: #39ff8a; }
+.contact__icon--gmail { color: #ff5d5d; }
+.contact__icon--gmail b {
+  position: absolute;
+  right: -2px;
+  bottom: -4px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--navy);
+  border: 1px solid rgba(255,255,255,.18);
+  color: #fff;
+  font: 700 .65rem var(--font-title);
+  z-index: 3;
+}
+.contact__card {
+  position: relative;
+  overflow: hidden;
+}
+.contact__card::after {
+  content: "";
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  right: -35px;
+  bottom: -55px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0,217,255,.11), transparent 68%);
+  pointer-events: none;
+  transition: transform .4s ease;
+}
+.contact__card:hover::after { transform: scale(1.7); }
